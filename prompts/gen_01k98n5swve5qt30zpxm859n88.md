@@ -1,12 +1,18 @@
-# 模擬香港 IG Reels 短片，風格像「瑜伽墊天氣台」官方帳號開即興天氣瑜伽！
+# 邊做瑜伽邊播天氣 香港主播創意氣象秀
 
 ▶️ **[喺 YouTube 睇呢條片](https://youtu.be/hu1PPEYGi14)**
+
+同一個天氣報導，兩種動作方式！瑜伽墊主播不斷轉換姿勢播報香港各地天氣，動感十足嘅氣象直播。
 
 | | |
 |---|---|
 | Sora 生成 id | `gen_01k98n5swve5qt30zpxm859n88` |
 | 時長 | 15.1s |
 | 解像度 | 704×1280 |
+
+**en** — Dynamic Yoga Weather Broadcast - Hong Kong's Fitness Forecast
+**ja** — ダイナミックヨガ天気予報 香港のフィットネス気象ショー
+**zh-Hans** — 边做瑜伽边播天气 香港主播创意气象秀
 
 ## Prompt（原文照登）
 

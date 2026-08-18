@@ -1,12 +1,18 @@
-# 模擬香港 IG Reels 短片，風格像「瑜伽墊天氣台」官方帳號開即興天氣瑜伽！
+# 瑜伽墊天氣台 香港氣象播報首秀
 
 ▶️ **[喺 YouTube 睇呢條片](https://youtu.be/tboo2jL2BMo)**
+
+香港電視台推出創意天氣播報方式！瑜伽墊主播邊做伸展邊報天氣，本港各區氣象預測就係咁播出。
 
 | | |
 |---|---|
 | Sora 生成 id | `gen_01k98mdbk1ekcafgcwzw6wmx8e` |
 | 時長 | 10.1s |
 | 解像度 | 704×1280 |
+
+**en** — Yoga Mat Weather Report - Hong Kong's Creative Forecast Live
+**ja** — ヨガマット天気予報 香港の創意的気象ライブ
+**zh-Hans** — 瑜伽垫天气预报 香港气象播报首秀
 
 ## Prompt（原文照登）
 
