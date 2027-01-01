@@ -7,7 +7,7 @@
 
 - 全部影片由 [OpenAI Sora](https://openai.com/sora) 生成
 - Prompt 原文照登，冇修飾、冇刪節
-- 共 216 條
+- 共 218 條
 
 | # | 標題 | 影片 | Prompt 原文 |
 |---:|---|:---:|:---:|
@@ -181,49 +181,51 @@
 | 168 | 電視台天氣播報 主播輕鬆廣東話講解香港氣象 | [▶️](https://youtu.be/M3MD5M7n7BI) | [原文](prompts/gen_01k9ba9c5af348z58bx8w2tsw8.md) |
 | 169 | 天氣報導員廣東話直播 香港今日天氣預測 | [▶️](https://youtu.be/Q7NVEhtoAf8) | [原文](prompts/gen_01k9ban0gjfdrsckxgefgknme1.md) |
 | 170 | 香港天氣播報 多雲有陽光 下午驟雨 最高26度 | [▶️](https://youtu.be/5-U975QUK58) | [原文](prompts/gen_01k9bb44rpek4b4pwwp3t3c76t.md) |
-| 171 | 清晨院落 農家女孩的洗漱詩意 | — | [原文](prompts/gen_01kk9x9d7qewsvqec6q2vkx8fj.md) |
-| 172 | 晨光梳洗 少女迎接新一天的溫柔時刻 | — | [原文](prompts/gen_01kk9x9q27enwt8xf5my6d0a68.md) |
-| 173 | 清晨戶外潑水洗臉 農家女孩的寧靜日常 | — | [原文](prompts/gen_01kk9xhsdqeg2a5h2jz68ykhqq.md) |
-| 174 | 晨露中梳理秀髮 農家庭院的靜心時刻 | — | [原文](prompts/gen_01kk9xj1qqe5bvwse7qrgk8241.md) |
-| 175 | 瑜伽直播 這位香港主播邊運動邊報天氣 | — | [原文](prompts/gen_01kkand7x6fxcbg51a1vbz9w1w.md) |
-| 176 | Swiss ball 上的伸展秘訣 運動恢復這樣做最有效 | — | [原文](prompts/gen_01kkandrewfy3v8vyb6pnq0mk6.md) |
-| 177 | 香港電視台天氣報導區，旁邊大型LCD顯示香港地圖及各地氣溫 | — | [原文](prompts/gen_01kkanvy2sf3qrnnxk22y9dswt.md) |
-| 178 | 香港天氣台 運動後的恢復伸展示範 | — | [原文](prompts/gen_01kkd1j1jee2avs9xb51mp6qnz.md) |
-| 179 | 香港天氣播報員示範瑜伽伸展 教你運動後正確恢復 | — | [原文](prompts/gen_01kkfxghy0e0v95aswwyws7s51.md) |
-| 180 | 香港天晴24度！邊播天氣邊做伸展運動 | — | [原文](prompts/gen_01kkfxqzc1eps8fprfrjpbaz0h.md) |
-| 181 | 運動後必做！專業示範正確的髖骨伸展動作 | — | [原文](prompts/gen_01kkfxr401fazawz4zfyy56drr.md) |
-| 182 | 香港天氣播報 健身大使現場示範瑜伽伸展運動恢復 | — | [原文](prompts/gen_01kkfy9eqqewns7ctxhcgefcbv.md) |
-| 183 | 晨光農家 手工石舂研磨 matcha 的靜心時刻 | — | [原文](prompts/gen_01kkhfb9wyfa297sme4kjrd7gg.md) |
-| 184 | 農家廚房 傳統石舂與呼吸韻律的療癒儀式 | — | [原文](prompts/gen_01kkhfbester6srqdxd0mzwft7.md) |
-| 185 | 晨光農舍 運動過後親手紮馬尾的寧靜時刻 | — | [原文](prompts/gen_01kkhgk3y9essbrafvzggq1y7c.md) |
-| 186 | 古法石舂 在呼吸般的節奏中研磨綠茶粉 | — | [原文](prompts/gen_01kkhgm1eyfmpvdxfx2vtsf5rc.md) |
-| 187 | 邊播天氣邊做瑜伽 香港周五活力健身時刻 | — | [原文](prompts/gen_01kkj669dqe1tshc6g802m8n1a.md) |
-| 188 | 天氣播報＋瑜伽伸展 運動恢復嘅完美結合 | — | [原文](prompts/gen_01kkj703naerksrrj999bx7eyx.md) |
-| 189 | 大雨傾盆屋簷下 踮起腳尖掛濕衣的瞬間 | — | [原文](prompts/gen_01kkkza36yf36tvv3gqpga90xm.md) |
-| 190 | 雨中伸手拉高衣物 農家女孩的舒展片刻 | — | [原文](prompts/gen_01kkkza8bhe9ka2cn93j9j63vt.md) |
-| 191 | 大雨中微笑 農家女孩晾衣的寧靜時刻 | — | [原文](prompts/gen_01kkm01g4af4w8am2n6281vg6h.md) |
-| 192 | 天氣報導加瑜伽伸展 專業運動恢復示範 | — | [原文](prompts/gen_01kkmqsmrpe50tmew791ygqne6.md) |
-| 193 | 邊播天氣邊練瑜伽 香港電視台的健身時刻 | — | [原文](prompts/gen_01kkmrkgbcemx9ta8hh439wgr7.md) |
-| 194 | 大雨滂沱敲太鼓 節奏與雨聲的對話 | — | [原文](prompts/gen_01kkpd9315f44t373c9q2qf4k0.md) |
-| 195 | 竹林暴雨中敲太鼓 傳統樂器的詩意演繹 | — | [原文](prompts/gen_01kkpd9kq8fb08n0grvzatqpr8.md) |
-| 196 | 晨光下湖上緩划 農家女的靜心小儀式 | — | [原文](prompts/gen_01kkq9kd9ceyrb6f8hxb8bvn6b.md) |
-| 197 | 晨光下的簡樸儀式 跪地用毛巾擦地的寧靜日常 | — | [原文](prompts/gen_01kkqa4y22fyfv52h1y8n25zar.md) |
-| 198 | Happy Sunday 天氣播報 健身大使邊報天氣邊做瑜伽 | — | [原文](prompts/gen_01kkqakynhfgntgy2mdpkmg58g.md) |
-| 199 | 瑜伽伸展動作示範 運動後肌肉舒緩必學 輕鬆恢復活力 | — | [原文](prompts/gen_01kkqam5kjfb69kjk26v5wgcxa.md) |
-| 200 | 清晨在鄉村湖上划艇 享受寧靜時光 | — | [原文](prompts/gen_01kkrxd8yfecnry2bpdwzvj7v5.md) |
-| 201 | 赤腳踩葡萄 鄉農家釀酒樂 | — | [原文](prompts/gen_01kkry27effkz9rtw02fpvx9pq.md) |
-| 202 | 葡萄汁飛濺 笑聲滿山谷 | — | [原文](prompts/gen_01kkry6hrgfd0s7ctdy47ddmcd.md) |
-| 203 | 木桶裡的甜蜜遊戲 踩碎紫葡萄 | — | [原文](prompts/gen_01kkry72wnen0tsqeb2d6a0fp8.md) |
-| 204 | 陽光下踏著葡萄 享受收穫季的歡樂 | — | [原文](prompts/gen_01kkrye8afe7t9trxbdakgery3.md) |
-| 205 | 葡萄汁濺滿身 純真喜悅寫在臉上 | — | [原文](prompts/gen_01kkryh8jsf6z889qjwad0my4r.md) |
-| 206 | 暴雨中拉馬 馬咪頑皮甩頭她狼狽追趕又搞笑 | — | [原文](prompts/gen_01kkrz8g3zf6r8wp19tjxnc9n7.md) |
-| 207 | 被馬拉得踉蹌 滿臉泥水 她卻忍不住笑著牽馬回家 | — | [原文](prompts/gen_01kkrz8q3hetja1ddhehgzvdk3.md) |
-| 208 | 盛夏海邊停車場 經典老爺車前的優雅互動時刻 | — | [原文](prompts/gen_01kktv8mbtej0s8n4pc7cr7a6c.md) |
-| 209 | 海風中的回眸 盛夏車展上綻放的自信笑容 | — | [原文](prompts/gen_01kktv93tsfwrvnkp18nr9185w.md) |
-| 210 | 盛夏海灘 復古車展的轉身時刻 | — | [原文](prompts/gen_01kktvggc3f6htkkvqh1zashzt.md) |
-| 211 | 經典老爺車旁 車展模特的優雅靠姿 | — | [原文](prompts/gen_01kktvgk7kfs2vdzfyvg9yc3ab.md) |
-| 212 | 海邊車展 海風吹拂中的回眸與笑容 | — | [原文](prompts/gen_01kktvnh4zfpzvspqgh3hmhrm5.md) |
-| 213 | 暴雨中騎牛 人牛互動在考驗中綻放信任 | — | [原文](prompts/gen_01kkvkz43pf1msvewxaj8qv093.md) |
-| 214 | 牛兒調皮 暴雨中騎牛險些滑落的爆笑時刻 | — | [原文](prompts/gen_01kkvm5kr0ff9aws0qq4s9dg97.md) |
-| 215 | 鄉村院落 農家女孩認真保養家中老拖拉機 | — | [原文](prompts/gen_01kkvmkkh4frdas01w6z8f9mnd.md) |
-| 216 | 暴雨泥路上 第一次握著方向盤的興奮與笑聲 | — | [原文](prompts/gen_01km3ckdskem0vkfc88c6ymwn4.md) |
+| 171 | 清晨院落 農家女孩的洗漱詩意 | [▶️](https://youtu.be/K1qJ5q9u4To) | [原文](prompts/gen_01kk9x9d7qewsvqec6q2vkx8fj.md) |
+| 172 | 晨光梳洗 少女迎接新一天的溫柔時刻 | [▶️](https://youtu.be/1J0HnVYXw9I) | [原文](prompts/gen_01kk9x9q27enwt8xf5my6d0a68.md) |
+| 173 | 清晨戶外潑水洗臉 農家女孩的寧靜日常 | [▶️](https://youtu.be/3pRlVey8xIY) | [原文](prompts/gen_01kk9xhsdqeg2a5h2jz68ykhqq.md) |
+| 174 | 晨露中梳理秀髮 農家庭院的靜心時刻 | [▶️](https://youtu.be/s6xpKIXdf5Y) | [原文](prompts/gen_01kk9xj1qqe5bvwse7qrgk8241.md) |
+| 175 | 瑜伽直播 這位香港主播邊運動邊報天氣 | [▶️](https://youtu.be/58W_ItCqclk) | [原文](prompts/gen_01kkand7x6fxcbg51a1vbz9w1w.md) |
+| 176 | Swiss ball 上的伸展秘訣 運動恢復這樣做最有效 | [▶️](https://youtu.be/3ybJAic2OBE) | [原文](prompts/gen_01kkandrewfy3v8vyb6pnq0mk6.md) |
+| 177 | 天氣主播一邊做瑜伽球伸展，一邊笑住報導香港今日天氣 | [▶️](https://youtu.be/rY7s5Ep6VoA) | [原文](prompts/gen_01kkanvy2sf3qrnnxk22y9dswt.md) |
+| 178 | 香港天氣台 運動後的恢復伸展示範 | [▶️](https://youtu.be/vrWu90-FvEI) | [原文](prompts/gen_01kkd1j1jee2avs9xb51mp6qnz.md) |
+| 179 | 香港天氣播報員示範瑜伽伸展 教你運動後正確恢復 | [▶️](https://youtu.be/geOXOtOBOK4) | [原文](prompts/gen_01kkfxghy0e0v95aswwyws7s51.md) |
+| 180 | 香港天晴24度！邊播天氣邊做伸展運動 | [▶️](https://youtu.be/v8bcC0F6dng) | [原文](prompts/gen_01kkfxqzc1eps8fprfrjpbaz0h.md) |
+| 181 | 運動後必做！專業示範正確的髖骨伸展動作 | [▶️](https://youtu.be/MQYFLgAIGnI) | [原文](prompts/gen_01kkfxr401fazawz4zfyy56drr.md) |
+| 182 | 香港天氣播報 健身大使現場示範瑜伽伸展運動恢復 | [▶️](https://youtu.be/XTLPstttZXg) | [原文](prompts/gen_01kkfy9eqqewns7ctxhcgefcbv.md) |
+| 183 | 晨光農家 手工石舂研磨 matcha 的靜心時刻 | [▶️](https://youtu.be/8PP9nEtx5IM) | [原文](prompts/gen_01kkhfb9wyfa297sme4kjrd7gg.md) |
+| 184 | 農家廚房 傳統石舂與呼吸韻律的療癒儀式 | [▶️](https://youtu.be/O_TOVSlKHXQ) | [原文](prompts/gen_01kkhfbester6srqdxd0mzwft7.md) |
+| 185 | 晨光農舍 運動過後親手紮馬尾的寧靜時刻 | [▶️](https://youtu.be/Sxc3XFEI6lY) | [原文](prompts/gen_01kkhgk3y9essbrafvzggq1y7c.md) |
+| 186 | 古法石舂 在呼吸般的節奏中研磨綠茶粉 | [▶️](https://youtu.be/5ZICK7cKeMo) | [原文](prompts/gen_01kkhgm1eyfmpvdxfx2vtsf5rc.md) |
+| 187 | 邊播天氣邊做瑜伽 香港周五活力健身時刻 | [▶️](https://youtu.be/mWW15dy55R4) | [原文](prompts/gen_01kkj669dqe1tshc6g802m8n1a.md) |
+| 188 | 天氣播報＋瑜伽伸展 運動恢復嘅完美結合 | [▶️](https://youtu.be/mPC2aNpW15Y) | [原文](prompts/gen_01kkj703naerksrrj999bx7eyx.md) |
+| 189 | 麥當勞黑板寫住生日快樂，女生搖動派對棒歡呼又大一歲，送上飛吻 | — | [原文](prompts/gen_01kkkrs7q6ewwt56wb8scnk82p.md) |
+| 190 | 麥當勞內手持派對星星棒，對鏡頭大喊生日快樂並送上飛吻 | — | [原文](prompts/gen_01kkkwsdpeeafr6n1hj59andxq.md) |
+| 191 | 大雨傾盆屋簷下 踮起腳尖掛濕衣的瞬間 | [▶️](https://youtu.be/GOCuIM32Efg) | [原文](prompts/gen_01kkkza36yf36tvv3gqpga90xm.md) |
+| 192 | 雨中伸手拉高衣物 農家女孩的舒展片刻 | [▶️](https://youtu.be/nmTdeR5kfKc) | [原文](prompts/gen_01kkkza8bhe9ka2cn93j9j63vt.md) |
+| 193 | 大雨中微笑 農家女孩晾衣的寧靜時刻 | [▶️](https://youtu.be/NlYc9qetEqk) | [原文](prompts/gen_01kkm01g4af4w8am2n6281vg6h.md) |
+| 194 | 天氣報導加瑜伽伸展 專業運動恢復示範 | [▶️](https://youtu.be/rJkC9Z0D03o) | [原文](prompts/gen_01kkmqsmrpe50tmew791ygqne6.md) |
+| 195 | 邊播天氣邊練瑜伽 香港電視台的健身時刻 | [▶️](https://youtu.be/EC96yHvQR-Q) | [原文](prompts/gen_01kkmrkgbcemx9ta8hh439wgr7.md) |
+| 196 | 大雨滂沱敲太鼓 節奏與雨聲的對話 | [▶️](https://youtu.be/mlApNll80ic) | [原文](prompts/gen_01kkpd9315f44t373c9q2qf4k0.md) |
+| 197 | 竹林暴雨中敲太鼓 傳統樂器的詩意演繹 | [▶️](https://youtu.be/kR64HN49UIQ) | [原文](prompts/gen_01kkpd9kq8fb08n0grvzatqpr8.md) |
+| 198 | 晨光下湖上緩划 農家女的靜心小儀式 | [▶️](https://youtu.be/4j3ox8Wky3s) | [原文](prompts/gen_01kkq9kd9ceyrb6f8hxb8bvn6b.md) |
+| 199 | 晨光下的簡樸儀式 跪地用毛巾擦地的寧靜日常 | [▶️](https://youtu.be/K38fLg7lK7Q) | [原文](prompts/gen_01kkqa4y22fyfv52h1y8n25zar.md) |
+| 200 | Happy Sunday 天氣播報 健身大使邊報天氣邊做瑜伽 | [▶️](https://youtu.be/q-NcWiMVdzI) | [原文](prompts/gen_01kkqakynhfgntgy2mdpkmg58g.md) |
+| 201 | 瑜伽伸展動作示範 運動後肌肉舒緩必學 輕鬆恢復活力 | [▶️](https://youtu.be/4n5_uQ47A4E) | [原文](prompts/gen_01kkqam5kjfb69kjk26v5wgcxa.md) |
+| 202 | 清晨在鄉村湖上划艇 享受寧靜時光 | [▶️](https://youtu.be/Eue_-GlJFJc) | [原文](prompts/gen_01kkrxd8yfecnry2bpdwzvj7v5.md) |
+| 203 | 赤腳踩葡萄 鄉農家釀酒樂 | [▶️](https://youtu.be/2358Lzo3ofM) | [原文](prompts/gen_01kkry27effkz9rtw02fpvx9pq.md) |
+| 204 | 葡萄汁飛濺 笑聲滿山谷 | [▶️](https://youtu.be/WiY9tFaoLhY) | [原文](prompts/gen_01kkry6hrgfd0s7ctdy47ddmcd.md) |
+| 205 | 木桶裡的甜蜜遊戲 踩碎紫葡萄 | [▶️](https://youtu.be/NxkSQ7BO0hw) | [原文](prompts/gen_01kkry72wnen0tsqeb2d6a0fp8.md) |
+| 206 | 陽光下踏著葡萄 享受收穫季的歡樂 | [▶️](https://youtu.be/_bAGOjIVfAk) | [原文](prompts/gen_01kkrye8afe7t9trxbdakgery3.md) |
+| 207 | 葡萄汁濺滿身 純真喜悅寫在臉上 | [▶️](https://youtu.be/2Ed6sed2FWM) | [原文](prompts/gen_01kkryh8jsf6z889qjwad0my4r.md) |
+| 208 | 暴雨中拉馬 馬咪頑皮甩頭她狼狽追趕又搞笑 | [▶️](https://youtu.be/8pJw_F4ogQU) | [原文](prompts/gen_01kkrz8g3zf6r8wp19tjxnc9n7.md) |
+| 209 | 被馬拉得踉蹌 滿臉泥水 她卻忍不住笑著牽馬回家 | [▶️](https://youtu.be/HtbIvjNpJoM) | [原文](prompts/gen_01kkrz8q3hetja1ddhehgzvdk3.md) |
+| 210 | 盛夏海邊停車場 經典老爺車前的優雅互動時刻 | [▶️](https://youtu.be/CqtYosDMlZk) | [原文](prompts/gen_01kktv8mbtej0s8n4pc7cr7a6c.md) |
+| 211 | 海風中的回眸 盛夏車展上綻放的自信笑容 | [▶️](https://youtu.be/RErqr1J-oyI) | [原文](prompts/gen_01kktv93tsfwrvnkp18nr9185w.md) |
+| 212 | 盛夏海灘 復古車展的轉身時刻 | [▶️](https://youtu.be/fW-POcp5OzE) | [原文](prompts/gen_01kktvggc3f6htkkvqh1zashzt.md) |
+| 213 | 經典老爺車旁 車展模特的優雅靠姿 | [▶️](https://youtu.be/yg36g6AAAT0) | [原文](prompts/gen_01kktvgk7kfs2vdzfyvg9yc3ab.md) |
+| 214 | 海邊車展 海風吹拂中的回眸與笑容 | [▶️](https://youtu.be/Zlqv9AQaduQ) | [原文](prompts/gen_01kktvnh4zfpzvspqgh3hmhrm5.md) |
+| 215 | 暴雨中騎牛 人牛互動在考驗中綻放信任 | [▶️](https://youtu.be/7dwcAURTFhw) | [原文](prompts/gen_01kkvkz43pf1msvewxaj8qv093.md) |
+| 216 | 牛兒調皮 暴雨中騎牛險些滑落的爆笑時刻 | [▶️](https://youtu.be/pQGX45I5k3U) | [原文](prompts/gen_01kkvm5kr0ff9aws0qq4s9dg97.md) |
+| 217 | 鄉村院落 農家女孩認真保養家中老拖拉機 | [▶️](https://youtu.be/dY1QqDcuMJo) | [原文](prompts/gen_01kkvmkkh4frdas01w6z8f9mnd.md) |
+| 218 | 暴雨泥路上 第一次握著方向盤的興奮與笑聲 | [▶️](https://youtu.be/k2WC8Hctap4) | [原文](prompts/gen_01km3ckdskem0vkfc88c6ymwn4.md) |

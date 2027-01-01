@@ -1,6 +1,6 @@
 # Swiss ball 上的伸展秘訣 運動恢復這樣做最有效
 
-_仲未上載到 YouTube。_
+▶️ **[喺 YouTube 睇呢條片](https://youtu.be/3ybJAic2OBE)**
 
 劇烈運動後的恢復同樣重要。透過 Swiss ball 伸展運動，舒緩肌肉疲勞，預防運動傷害。跟著專業瑜伽師學習正確的舒緩動作，讓身體更健康。
 

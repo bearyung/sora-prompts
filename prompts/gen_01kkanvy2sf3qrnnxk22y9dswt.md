@@ -1,12 +1,18 @@
-# 香港電視台天氣報導區，旁邊大型LCD顯示香港地圖及各地氣溫
+# 天氣主播一邊做瑜伽球伸展，一邊笑住報導香港今日天氣
 
-_仲未上載到 YouTube。_
+▶️ **[喺 YouTube 睇呢條片](https://youtu.be/rY7s5Ep6VoA)**
+
+天氣主播在瑜伽球上做伸展，一邊報導香港今日天氣，多雲間有微雨，下午最高約19度，運動後嘅舒緩示範。
 
 | | |
 |---|---|
 | Sora 生成 id | `gen_01kkanvy2sf3qrnnxk22y9dswt` |
 | 時長 | 15.1s |
 | 解像度 | 704×1280 |
+
+**en** — HK weather report with a Swiss ball stretch routine
+**ja** — 香港の天気キャスターがスイスボールでストレッチしながら天気を報道
+**zh-Hans** — 天气主播一边做瑜伽球伸展，一边微笑播报香港今日天气
 
 ## Prompt（原文照登）
 

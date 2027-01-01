@@ -1,6 +1,6 @@
 # Happy Sunday 天氣播報 健身大使邊報天氣邊做瑜伽
 
-_仲未上載到 YouTube。_
+▶️ **[喺 YouTube 睇呢條片](https://youtu.be/q-NcWiMVdzI)**
 
 天氣晴朗、氣溫舒適嘅 Sunday，正係做瑜伽放鬆身體嘅好時候。聽健身推廣大使 Alice 邊報香港天氣，邊教你運動後恢復伸展，輕鬆重拾活力。
 
