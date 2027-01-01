@@ -199,8 +199,8 @@
 | 186 | 古法石舂 在呼吸般的節奏中研磨綠茶粉 | [▶️](https://youtu.be/5ZICK7cKeMo) | [原文](prompts/gen_01kkhgm1eyfmpvdxfx2vtsf5rc.md) |
 | 187 | 邊播天氣邊做瑜伽 香港周五活力健身時刻 | [▶️](https://youtu.be/mWW15dy55R4) | [原文](prompts/gen_01kkj669dqe1tshc6g802m8n1a.md) |
 | 188 | 天氣播報＋瑜伽伸展 運動恢復嘅完美結合 | [▶️](https://youtu.be/mPC2aNpW15Y) | [原文](prompts/gen_01kkj703naerksrrj999bx7eyx.md) |
-| 189 | 麥當勞黑板寫住生日快樂，女生搖動派對棒歡呼又大一歲，送上飛吻 | — | [原文](prompts/gen_01kkkrs7q6ewwt56wb8scnk82p.md) |
-| 190 | 麥當勞內手持派對星星棒，對鏡頭大喊生日快樂並送上飛吻 | — | [原文](prompts/gen_01kkkwsdpeeafr6n1hj59andxq.md) |
+| 189 | 麥當勞黑板寫住生日快樂，女生搖動派對棒歡呼又大一歲，送上飛吻 | [▶️](https://youtu.be/_dlKwERu0GU) | [原文](prompts/gen_01kkkrs7q6ewwt56wb8scnk82p.md) |
+| 190 | 麥當勞內手持派對星星棒，對鏡頭大喊生日快樂並送上飛吻 | [▶️](https://youtu.be/GZ25Iwrn6HM) | [原文](prompts/gen_01kkkwsdpeeafr6n1hj59andxq.md) |
 | 191 | 大雨傾盆屋簷下 踮起腳尖掛濕衣的瞬間 | [▶️](https://youtu.be/GOCuIM32Efg) | [原文](prompts/gen_01kkkza36yf36tvv3gqpga90xm.md) |
 | 192 | 雨中伸手拉高衣物 農家女孩的舒展片刻 | [▶️](https://youtu.be/nmTdeR5kfKc) | [原文](prompts/gen_01kkkza8bhe9ka2cn93j9j63vt.md) |
 | 193 | 大雨中微笑 農家女孩晾衣的寧靜時刻 | [▶️](https://youtu.be/NlYc9qetEqk) | [原文](prompts/gen_01kkm01g4af4w8am2n6281vg6h.md) |
