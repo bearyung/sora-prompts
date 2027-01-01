@@ -1,12 +1,27 @@
 # Sora Prompt Archive
 
-呢個 repo 收錄咗每條上載到 YouTube 嘅 Sora 短片，佢哋嘅完整生成 prompt，一字不改。
+Every prompt behind the AI-generated clips on
+**[傻啦講呢啲 / @soraupmud](https://www.youtube.com/@soraupmud)** — 229 of them,
+reproduced verbatim. The videos live on YouTube; the prompts that made them live here.
+Each row below links both ways.
 
-影片本身喺 YouTube，prompt 全文喺呢度 —— 想睇某條片點樣生成出嚟，撳返對應嘅
-「原文」連結就得。
+They were generated with OpenAI Sora and Sora 2. That service is no longer available,
+so this is an archive, published for anyone who wants to study how the prompts were
+written — wording, camera, lighting, wardrobe, how a shot is put together. Take them,
+test them, change them.
 
-- 全部影片由 [OpenAI Sora](https://openai.com/sora) 生成
+> 🔔 All videos are AI-generated. No real people and no reference photos were used.
+> Every AI character is designed to be 18 or older.
+
+---
+
+呢個 repo 收錄咗每條上載到 YouTube 嘅短片，佢哋嘅完整生成 prompt，一字不改。
+影片本身喺 [傻啦講呢啲](https://www.youtube.com/@soraupmud)，prompt 全文喺呢度 ——
+想睇某條片點樣生成出嚟，撳返對應嘅「原文」連結就得。
+
+- 全部影片由 [OpenAI Sora](https://openai.com/sora) / Sora 2 生成，個服務而家已經冇得用
 - Prompt 原文照登，冇修飾、冇刪節
+- 擺出嚟係想同大家做技術交流
 - 共 229 條
 
 | # | 標題 | 影片 | Prompt 原文 |
