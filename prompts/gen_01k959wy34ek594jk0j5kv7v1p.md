@@ -7,8 +7,9 @@
 | | |
 |---|---|
 | Sora 生成 id | `gen_01k959wy34ek594jk0j5kv7v1p` |
-| 時長 | 15.1s |
+| 時長 | 14.3s |
 | 解像度 | 704×1280 |
+| 剪裁 | 切走片頭 0.80s（原片 15.1s）|
 
 **en** — Fry Dropped at Hong Kong McDonald's, Playful Glance
 **ja** — 香港のマクドナルド、ポテトが床に落ちていたずらっぽく拾ってとお願い

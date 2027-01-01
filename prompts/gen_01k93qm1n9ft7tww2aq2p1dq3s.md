@@ -7,8 +7,9 @@
 | | |
 |---|---|
 | Sora 生成 id | `gen_01k93qm1n9ft7tww2aq2p1dq3s` |
-| 時長 | 15.1s |
+| 時長 | 14.4s |
 | 解像度 | 704×1280 |
+| 剪裁 | 切走片頭 0.65s（原片 15.1s）|
 
 **en** — Hong Kong Street Walk: Girl Smiles Up and Speaks Sweet Cantonese
 **ja** — 香港の繁華街、歩道で並んで歩く女の子が見上げて甘えるように微笑む

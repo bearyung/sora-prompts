@@ -7,8 +7,9 @@
 | | |
 |---|---|
 | Sora 生成 id | `gen_01k941qmbdfk68r1y1zfvktnkg` |
-| 時長 | 15.1s |
+| 時長 | 14.5s |
 | 解像度 | 704×1280 |
+| 剪裁 | 切走片頭 0.60s（原片 15.1s）|
 
 **en** — Hong Kong McDonald's Fries Drop, Cute Cantonese Plea
 **ja** — 香港のマクドナルドでポテトが落下、甘えて手伝いをお願い

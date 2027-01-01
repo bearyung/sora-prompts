@@ -7,8 +7,9 @@
 | | |
 |---|---|
 | Sora 生成 id | `gen_01k940f1a1epa8mv9d5h7efbtb` |
-| 時長 | 15.1s |
+| 時長 | 14.7s |
 | 解像度 | 704×1280 |
+| 剪裁 | 切走片頭 0.38s（原片 15.1s）|
 
 **en** — Handheld Hong Kong McDonald's clip: dropped fries, cheerful Cantonese banter
 **ja** — 香港のマクドナルドで、落ちたポテトを一緒に拾う二人

@@ -7,8 +7,9 @@
 | | |
 |---|---|
 | Sora 生成 id | `gen_01k93q2tp0em3afc3h8x3anj3t` |
-| 時長 | 15.1s |
+| 時長 | 14.9s |
 | 解像度 | 704×1280 |
+| 剪裁 | 切走片頭 0.20s（原片 15.1s）|
 
 **en** — Hong Kong street walk: a Japanese girl speaks Cantonese to invite you out
 **ja** — 香港の繁華街、日本人の女の子が広東語で「今日は一緒に過ごそう」と笑顔で誘う

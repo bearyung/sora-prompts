@@ -7,8 +7,9 @@
 | | |
 |---|---|
 | Sora 生成 id | `gen_01k94216mpeht8bv82tf40hqd8` |
-| 時長 | 15.1s |
+| 時長 | 14.7s |
 | 解像度 | 704×1280 |
+| 剪裁 | 切走片頭 0.42s（原片 15.1s）|
 
 **en** — Fries Fall on the Floor at Hong Kong McDonald's, Girl Asks Partner to Grab Them
 **ja** — 香港のマクドナルドでポテトが床に落ちた！彼女がテーブルの下に潜って拾うよう頼むシーン

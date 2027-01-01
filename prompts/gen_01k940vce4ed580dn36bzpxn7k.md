@@ -7,8 +7,9 @@
 | | |
 |---|---|
 | Sora 生成 id | `gen_01k940vce4ed580dn36bzpxn7k` |
-| 時長 | 15.1s |
+| 時長 | 14.9s |
 | 解像度 | 704×1280 |
+| 剪裁 | 切走片頭 0.21s（原片 15.1s）|
 
 **en** — Hong Kong McDonald's Fries Drop, Cute Pick-Up Request
 **ja** — 香港のマクドで、ポテトを落として笑顔で拾ってとお願いする場面
